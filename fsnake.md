@@ -1,0 +1,12 @@
+# Flower Snake
+
+Game Summary: The snake eats flower and avoids x obstacle that increases speed every stage. The objective is to make it to stage seven - during challenge whoever makes it to stage seven in either round wins by default. Feature: Classic theme song, Effects, draggable controls, auto players, challenge player. User Experience: Start Screen - with main menu consisting start button, challenge and watch player. footer menu with contribute, releases, privacy
+
+
+
+https://mngz47.github.io/F-Snake/
+
+https://mngz47.itch.io/flower-snake-vr
+
+https://www.newgrounds.com/portal/view/919940
+
