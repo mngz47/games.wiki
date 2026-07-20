@@ -1,4 +1,4 @@
-#Kasi Nametest
+# Kasi Nametest
 
 Embark on a thrilling journey through the vibrant tapestry of Mzansi Kasi culture with our Name Test Game! Discover which township best resonates with your spirit by simply typing in your name.
 
@@ -13,6 +13,6 @@ https://mngz47.github.io/kasi_nametest/
 https://mngz47.itch.io/kasi-nametest
 
 
-#Categories
+# Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/app.html
