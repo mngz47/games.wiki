@@ -24,6 +24,10 @@ https://mngz47.github.io/pamel_slots/
 
 https://mngz47.itch.io/pamel-slots
 
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/casino.html
+
 
 
 
