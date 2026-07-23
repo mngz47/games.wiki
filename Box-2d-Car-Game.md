@@ -1,5 +1,9 @@
 # Box 2d Car Game
 
+
+Use timing and momentum to jump across the hill using your racing car. Navigate the difficult terrain as the stages increase. 
+
+
 Battle City: Defend and Conquer in the Tank Warfare Arena
 
 
@@ -40,6 +44,12 @@ Battle City stands as a testament to the enduring appeal of tank warfare games. 
 # Play
 
 https://mngz47.github.io/HTML5-Games/box2d-car-game/
+
+https://mngz47.itch.io/box2dcar
+
+https://www.newgrounds.com/portal/view/1043400
+
+
 
 # Categories
 
