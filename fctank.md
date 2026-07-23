@@ -37,3 +37,11 @@ The success of *Battle City* paved the way for subsequent tank-themed games, sho
 **Conclusion:**
 
 *Battle City* stands as a testament to the enduring appeal of tank warfare games. Its strategic depth, multi-directional gameplay, and the imperative to defend the player's base have solidified its place as a classic title. As players command their tanks and engage in relentless battles, *Battle City* remains a nostalgic journey into the golden era of video gaming, where pixelated tanks and phoenix symbols became symbols of gaming triumph and strategic mastery.
+
+# Play
+
+https://mngz47.github.io/games/fctank/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/cars.html
