@@ -25,9 +25,6 @@ With its fair and transparent algorithms, Pamel Slots ensures a balanced and enj
 In summary, Pamel Slots is a visually stunning, technologically advanced virtual slot machine that offers a diverse range of themes and a captivating gaming experience for players of all levels.
 
 
-Facebook:
-
-https://www.facebook.com/Pamel-Slots-110581990826969
 
 
 # Play
