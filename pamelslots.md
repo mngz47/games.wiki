@@ -1,5 +1,8 @@
 # Pamel Slots
 
+<img width="1285" height="632" alt="pamel_slots" src="https://github.com/user-attachments/assets/f88c456b-acae-4d1a-b8c8-7fbe5770ccc7" />
+
+
 Captivating virtual slot machine that combines the thrill of traditional slot gaming with modern digital innovation. Designed to provide an immersive and entertaining experience, Pamel Slots boasts a visually stunning interface with vibrant colors, dynamic graphics, and smooth animations.
 
 Players entering the world of Pamel Slots will be greeted by a user-friendly interface, making it easy to navigate and enjoy the gameplay. The thematic design of the virtual slot machine is carefully crafted to evoke excitement, whether it be through the use of thematic symbols, background visuals, or sound effects.
