@@ -18,7 +18,7 @@ In summary, Travis Slots is a visually stunning, technologically advanced virtua
 
 # Play
 
-https://mngz47.github.io/travis-slot-machine/
+https://mngz47.github.io/travis-slot-machine/<br>
 https://mngz47.itch.io/tr
 
 
