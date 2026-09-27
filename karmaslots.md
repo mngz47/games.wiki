@@ -1,5 +1,7 @@
 # Karma Slots
 
+<img width="295" height="238" alt="karma_slots" src="https://github.com/user-attachments/assets/05b445d6-81a4-4a03-8978-255dcd042dbb" />
+
 Karma Slots is a simple slot machine game made in Javascript for HTML5 and canvas. It uses a simple "Reddit" inspired theme.
 
 License Info
