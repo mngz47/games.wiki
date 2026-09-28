@@ -1,3 +1,8 @@
+# Falling Bottle Test
+
+<img width="356" height="530" alt="falling bottle - focus test" src="https://github.com/user-attachments/assets/6fdbd0de-539f-4f66-8e2f-e55558ddc21d" />
+
+
 **Falling Bottle Challenge: A Dexterity Test of Precision**
 
 **Introduction:**
@@ -29,3 +34,14 @@ Given the nature of the challenge, *Falling Bottle Challenge* may inspire a sens
 **Conclusion:**
 
 *Falling Bottle Challenge* offers a fresh and exciting twist to the gaming landscape, emphasizing precision and timing in a unique and accessible format. As players embark on the quest to drop the spinning bottle flawlessly, the game's fun and competitive nature is sure to captivate audiences seeking a dexterity test that combines skill with pure enjoyment.
+
+# Play
+
+https://mngz47.github.io/games/bottle3/ <br>
+
+https://mngz47.itch.io/falling-bottle-test
+
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
