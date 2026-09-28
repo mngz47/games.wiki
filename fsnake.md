@@ -21,3 +21,6 @@ https://mngz47.itch.io/flower-sn
 
 https://www.newgrounds.com/portal/view/919940
 
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
