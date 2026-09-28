@@ -1,3 +1,7 @@
+# Block Down - Tetris
+
+<img width="884" height="652" alt="block_down_tetris" src="https://github.com/user-attachments/assets/820bceb2-fd9f-401a-9e1f-543664615079" />
+
 **Block Down: A Classic Puzzle Game**
 
 **Introduction:**
@@ -30,3 +34,14 @@
 Since its inception, *Block Down* has inspired numerous variations and adaptations across different platforms. Its influence extends beyond the realm of traditional gaming, impacting the design of other puzzle games and contributing to the enduring popularity of the falling-block genre.
 
 In conclusion, *Block Down* remains a beloved and iconic puzzle game, celebrated for its simplicity, addictive gameplay, and enduring appeal. As players continue to enjoy the challenge of completing lines and chasing high scores, the legacy of *Block Down* endures in the rich tapestry of gaming history.
+
+# Play
+
+https://mngz47.github.io/games/blockdown/ <br>
+
+https://mngz47.itch.io/block-down
+
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
