@@ -1,5 +1,8 @@
 # Kasi Nametest
 
+<img width="1342" height="685" alt="kasi_nametest" src="https://github.com/user-attachments/assets/8c9bbebc-7497-4d9d-b6ec-e16f47a03ac6" />
+
+
 Embark on a thrilling journey through the vibrant tapestry of Mzansi Kasi culture with our Name Test Game! Discover which township best resonates with your spirit by simply typing in your name.
 
 # Articles
