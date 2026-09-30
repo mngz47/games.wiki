@@ -1,7 +1,7 @@
-# Unick Clipping Telegram Bot
+# Unick Clipping Telegram Clipping Bot
 
-<img src=[https://raw.githubusercontent.com/mngz47/productlists-resources/main/](https://raw.githubusercontent.com/mngz47/productlists-resources/main/p_logo.jpg)Unick_Telegram_Clipping_Bot_Banner.jpg width=100% />
-<h3>Unick Telegram Clipping Bot</h3>
+<img width="640" height="348" alt="Unick_Telegram_Clipping_Bot_Banner" src="https://github.com/user-attachments/assets/d28e156a-684d-4c09-aa57-9a00aacb4a2c" />
+
 
 Hi, I noticed your channel and realized you spend time creating videos. But you don't have to spend any time on it at all. 
 <br><br>
@@ -31,7 +31,7 @@ To learn about clipping find the training through the link (https://mngz47.itch.
 
 # Play
 
-<a href=https://t.me/uun1ck_bot?start=ref_3knjqzau34 >Unick Telegram Clipping Bot</a>
+[Unick Telegram Clipping Bot](https://t.me/uun1ck_bot?start=ref_3knjqzau34)
 
 
 # Categories
