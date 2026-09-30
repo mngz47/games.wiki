@@ -2,6 +2,25 @@
 
 <img width="640" height="348" alt="Unick_Telegram_Clipping_Bot_Banner" src="https://github.com/user-attachments/assets/d28e156a-684d-4c09-aa57-9a00aacb4a2c" />
 
+Generate 100 high quality clips using Unick Telegram bot. You can feed it different text and photos. Within two minutes, you’ll have over 100 videos generated from that single video.
+
+Check the videos:
+1 video:
+https://www.youtube.com/shorts/0nPdSnqOado
+https://www.youtube.com/shorts/0tzHFkK2sv8
+https://www.youtube.com/shorts/D9eP2oQi4u8
+https://www.youtube.com/shorts/ebf2WkkbuaA
+
+2 video:
+https://www.youtube.com/shorts/_5HNl20xtd8
+https://www.youtube.com/shorts/OFUgqnaA8kU
+https://www.youtube.com/shorts/1Yk1LwuiK0g
+https://www.youtube.com/shorts/qplXdmJg2j
+https://www.youtube.com/shorts/OKShefaDLSw
+https://youtube.com/shorts/-AWAEAMTvPg?si=uol6CUAroV_N-CSO
+https://youtube.com/shorts/AGTWfqgr5e8?si=nkzqCW8ISobCJrvr
+
+Message from @apexceo
 
 Hi, I noticed your channel and realized you spend time creating videos. But you don't have to spend any time on it at all. 
 <br><br>
