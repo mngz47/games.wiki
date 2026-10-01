@@ -1,4 +1,4 @@
-#Clipping Tool
+# Clipping Tool
 
 <img width="1366" height="641" alt="home_tab_1" src="https://github.com/user-attachments/assets/8a564f6c-09a7-4646-ab80-ef3a0a64c745" />
 
