@@ -38,10 +38,9 @@ In conclusion, your fond memories of *Attack on Ball* and your suggestions for u
 
 # Play
 
-https://mngz47.github.io/games/circlepath/ <br>
+https://mngz47.github.io/games/attackonball/ <br>
 
-https://mngz47.itch.io/circle-path
-
+https://mngz47.itch.io/attack-on-ball
 
 # Categories
 
