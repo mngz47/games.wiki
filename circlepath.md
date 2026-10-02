@@ -36,3 +36,14 @@ Success in *Circle Path* requires not only precise timing but also strategic thi
 **Conclusion:**
 
 *Circle Path* is a testament to the beauty of simplicity in gaming, offering players a captivating experience that revolves around precision timing and strategic thinking. With its dynamic scoring system and accessible design, the game provides an engaging platform for players to hone their skills, strive for high scores, and enjoy the satisfaction of mastering the perfect touch.
+
+# Play
+
+https://mngz47.github.io/games/circlepath/ <br>
+
+https://mngz47.itch.io/circle-path
+
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
