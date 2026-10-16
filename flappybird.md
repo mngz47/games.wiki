@@ -37,3 +37,11 @@ Despite its brief time in the limelight, *Flappy Bird* left a lasting legacy. It
 **Conclusion:**
 
 *Flappy Bird* remains a notable chapter in the history of mobile gaming. Its rise to fame, sudden removal, and enduring legacy showcase the unpredictable nature of the gaming industry. Dong Nguyen's creation exemplifies how a straightforward concept, paired with addictive gameplay, can capture the attention of millions and leave an everlasting impact on the culture of mobile gaming.
+
+# Play
+
+https://mngz47.github.io/games/flappybird/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
