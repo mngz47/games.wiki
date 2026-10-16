@@ -41,3 +41,11 @@ Due to its intuitive controls and engaging mechanics, *Fruit Ninja* found its wa
 **Conclusion:**
 
 *Fruit Ninja* stands as a testament to the power of simplicity in gaming. Its success lies not only in the joy of fruit slicing but in the game's ability to create an immersive and enjoyable experience for players of all ages. With its legacy extending across various platforms and adaptations, *Fruit Ninja* remains a beloved and iconic entry in the ever-evolving landscape of mobile gaming.
+
+# Play
+
+https://mngz47.github.io/games/fruit/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
