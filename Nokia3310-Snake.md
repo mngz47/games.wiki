@@ -10,4 +10,10 @@ The Nokia 3310, which was released in 2000, became one of the best-selling mobil
 
 Snake Xenzia’s success continued to influence the development of mobile games, with its mechanics serving as the foundation for many future titles in the genre. The game remains a nostalgic favorite for many who remember it as one of the first widely played mobile games, and it has been included in various versions of Nokia phones over the years.
 
-https://mngz47.github.io/games/Nokia3310-Snake/
+# Play
+
+https://mngz47.github.io/Nokia3310-Snake/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
