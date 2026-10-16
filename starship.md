@@ -1,6 +1,8 @@
 # Star Ship
 
-Use your spaceship to battle across space
+Galactic Defender: Duck Attack offers a thrilling combination of space shooter action, strategic duck deployment, and shield preservation mechanics. With its unique twist on traditional space shooters and engaging gameplay features, it promises an entertaining and challenging cosmic adventure for players seeking interstellar excitement.
+
+Use your spaceship to battle across space.
 
 **Flappy Bird: Soaring Through the Mobile Gaming Phenomenon**
 
