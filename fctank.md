@@ -45,3 +45,5 @@ https://mngz47.github.io/games/fctank/
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/cars.html
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
