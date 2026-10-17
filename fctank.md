@@ -42,6 +42,8 @@ The success of *Battle City* paved the way for subsequent tank-themed games, sho
 
 https://mngz47.github.io/games/fctank/
 
+https://mngz47.itch.io/fc-tank
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/cars.html
