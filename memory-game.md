@@ -8,6 +8,8 @@ Memory Game (also known as Concentration) is a card game in which players aim to
 
 https://mngz47.github.io/memory-game/
 
+https://mngz47.itch.io/memory
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
