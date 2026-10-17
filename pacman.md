@@ -4,7 +4,9 @@ Maze Adventure is a timeless classic arcade game that has captivated generations
 
 # Play
 
-https://mngz47.github.io/games/pacman/
+https://mngz47.github.io/games/pacman/ <br>
+https://mngz47.itch.io/pac-man
+
 
 # Categories
 
