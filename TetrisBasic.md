@@ -14,4 +14,12 @@ The game's cultural and historical significance is immense. It is widely regarde
 
 Tetris has also been the subject of various academic studies and debates, particularly due to its impact on cognitive skills such as spatial reasoning and problem-solving. Its influence extends beyond gaming, having been referenced in art, literature, and even the field of psychology. The game continues to evolve and remains a beloved and enduring part of the global gaming landscape.
 
+# Play
+
 https://mngz47.github.io/Tetris-Basic/
+
+https://mngz47.itch.io/tetris-basic
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
