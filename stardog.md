@@ -44,6 +44,8 @@ Despite its brief time in the limelight, *Flappy Bird* left a lasting legacy. It
 
 https://mngz47.github.io/games/stardog/
 
+https://mngz47.itch.io/star-dog
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
