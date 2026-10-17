@@ -1,3 +1,4 @@
+# Get Cocks Comb
 
 ![image](https://github.com/mngz47/games/assets/15697629/dee31f2e-e4fd-4356-a1b0-b78e10d95274)
 
@@ -45,3 +46,11 @@ Players can share their high scores, strategies, and reflex achievements within 
 **Conclusion:**
 
 *Catch Comb, Avoid Bomb* stands as a thrilling testament to the fusion of entertainment and skill development within the mobile gaming landscape. With its emphasis on reflex mastery, engaging gameplay dynamics, and a visually stimulating design, the game offers players an exhilarating journey through the world of quick thinking and swift action. As players strive to catch combs and avoid bombs, *Catch Comb, Avoid Bomb* promises not only excitement but also the satisfaction of witnessing one's reflexes reach new heights.
+
+# Play
+
+https://mngz47.github.io/games/getcockscomb/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
