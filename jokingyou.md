@@ -41,3 +41,11 @@ Players can share their maze-solving strategies, humorous encounters, and achiev
 **Conclusion:**
 
 *Joking You Game* stands as a testament to the fusion of entertainment and skill development within the gaming landscape. With its emphasis on maze navigation, playful dynamics, and a visually stimulating design, the game offers players a delightful journey through a world where laughter and challenges coexist. As players navigate through the maze of laughter, *Joking You Game* promises not only a test of skills but also a joyful escape into a whimsical gaming experience.
+
+# Play
+
+https://mngz47.github.io/games/jokingyou/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
