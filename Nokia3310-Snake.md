@@ -14,6 +14,8 @@ Snake Xenzia’s success continued to influence the development of mobile games,
 
 https://mngz47.github.io/Nokia3310-Snake/
 
+https://mngz47.itch.io/nokia-snake
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
