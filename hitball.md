@@ -1,3 +1,4 @@
+# Hit Ball 
 
 ![image](https://github.com/mngz47/games/assets/15697629/ddd3f98d-beb0-4295-8e8b-edb7a518692d)
 
@@ -45,3 +46,11 @@ Players can share their high scores, strategies, and achievements within the gam
 **Conclusion:**
 
 *Ball Aim Challenge* stands as a testament to the fusion of entertainment and skill development within the mobile gaming landscape. With its emphasis on precision aiming, engaging gameplay dynamics, and visually stimulating design, the game offers players an immersive journey through the world of accuracy and strategic targeting. As players aim at balls to score points while evading the red ball, *Ball Aim Challenge* promises not only excitement but also the satisfaction of mastering the art of precision in the mobile gaming arena.
+
+# Play
+
+https://mngz47.github.io/games/hitball/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
