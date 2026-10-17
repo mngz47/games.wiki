@@ -1,6 +1,7 @@
 
-![image](https://github.com/mngz47/games/assets/15697629/171fa95f-c0b8-4a5b-a7c7-f454b537343f)
+# Fruit War
 
+![image](https://github.com/mngz47/games/assets/15697629/171fa95f-c0b8-4a5b-a7c7-f454b537343f)
 
 **Fruit War: Racing Through the Juicy Adventure**
 
@@ -41,3 +42,11 @@ The game encourages community interaction through leaderboards, achievements, an
 **Conclusion:**
 
 *Fruit War* represents a delightful departure from conventional running games, infusing the genre with a burst of color, creativity, and competitive spirit. With its engaging gameplay dynamics, visually captivating design, and the promise of challenging obstacles, the game offers players an exciting and memorable racing experience. As participants guide their fruity avatars to the finish line, *Fruit War* stands as a testament to the innovation and joy that can be found in the ever-evolving world of mobile gaming.
+
+# Play
+
+https://mngz47.github.io/games/fruitwar/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
