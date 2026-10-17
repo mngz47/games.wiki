@@ -44,6 +44,10 @@ https://mngz47.github.io/games/flappybird/
 
 https://mngz47.itch.io/flappy-bird
 
+https://mngz47.github.io/games/flappybird3/
+
+https://mngz47.itch.io/flappy-bird-3
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
