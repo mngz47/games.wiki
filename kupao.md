@@ -1,3 +1,5 @@
+# Kupao Platformer
+
 ![image](https://github.com/mngz47/games/assets/15697629/b1a7c10c-7846-43eb-b8bb-2aaed8c30554)
 
 **Flash's Gem Quest: Navigating the 2D Platform Adventure**
@@ -43,3 +45,12 @@ The game promotes community interaction through score-sharing, leaderboards, and
 **Conclusion:**
 
 *Flash's Gem Quest* stands as a captivating addition to the 2D platformer genre, blending classic elements with innovative challenges. With its engaging gameplay dynamics, visually stimulating design, and a mix of primary and secondary goals, the game offers players a thrilling journey through diverse landscapes. As Flash embarks on a quest to find switches, beat the clock, and collect stolen gems, *Flash's Gem Quest* invites players to relive the excitement of classic platform adventures while discovering new twists in a gem-filled world.
+
+
+# Play
+
+https://mngz47.github.io/games/kupao/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/platformer.html
