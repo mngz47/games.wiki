@@ -1,3 +1,4 @@
+# Magic Plain 
 
 ![image](https://github.com/mngz47/games/assets/15697629/3d01f1dc-f801-4fd3-8dff-94da9e7799a7)
 
@@ -42,3 +43,11 @@ The game is not only known for its immersive gameplay but also for its humor and
 **Conclusion:**
 
 *Magicka* invites players to embark on an enchanting journey, blending the complexities of spellcasting with the rich tapestry of Norse mythology. With its cooperative gameplay, innovative mechanics, and a touch of humor, the game has etched its place in the hearts of those seeking a magical and memorable gaming experience. As players traverse the mystical realms, battling evil and crafting spells, *Magicka* remains a spellbinding adventure that continues to captivate and entertain.
+
+# Play
+
+https://mngz47.github.io/games/magicplain/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
