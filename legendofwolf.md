@@ -1,3 +1,5 @@
+# Legend Of Wolf
+
 ![image](https://github.com/mngz47/games/assets/15697629/e4a5941c-6435-4217-a38d-795d7e4be21a)
 
 **Wolf Game: Unveiling the Enigmatic Narrative**
@@ -37,3 +39,11 @@ Revelations emerge as the trial reaches its climax. The Wolf's identity is expos
 **Conclusion:**
 
 *Wolf Game* weaves a narrative tapestry of suspense, trust, and deception, immersing players and readers alike in a gripping tale of survival. As the players confront the shadows of the mysterious building and the cruel game that binds them, *Wolf Game* transcends mere gameplay, becoming a captivating story of human nature and the relentless pursuit of survival in the face of uncertainty.
+
+# Play
+
+https://mngz47.github.io/games/legendofwolf/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
