@@ -1,3 +1,5 @@
+# Knife Hit 3
+
 ![image](https://github.com/mngz47/games/assets/15697629/d501e0f8-caf3-432e-816d-fb2f2e1f12c8)
 
 **Knife Challenge: Mastering Precision and Skill**
@@ -43,3 +45,11 @@ The *Knife Challenge* is designed for accessibility, featuring user-friendly con
 **Conclusion:**
 
 The *Knife Challenge* stands as a thrilling testament to the fusion of precision, skill, and excitement within the mobile gaming landscape. With its engaging gameplay dynamics, visually stimulating design, and the promise of unlocking exclusive knives, the game offers players a captivating journey through the intense art of knife mastery. As players time their actions, target carefully, and face off against challenging bosses, the *Knife Challenge* invites them to become true masters of the blade.
+
+# Play
+
+https://mngz47.github.io/games/knifehit3/ 
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
