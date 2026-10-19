@@ -1,3 +1,5 @@
+# Kite
+
 ![image](https://github.com/mngz47/games/assets/15697629/7df679bc-4e59-43e0-9e58-f0c177b35fea)
 
 **Kite Flying - Pipa Combate: Soaring in the Sky, Cutting through the Phenomenon**
@@ -43,3 +45,11 @@ The game is designed for accessibility, offering user-friendly controls that cat
 **Conclusion:**
 
 *Kite Flying - Pipa Combate* stands as a testament to the fusion of tradition and technology, bringing the joy of kite flying to the digital realm. With its realistic simulation, multiplayer battles, and global appeal, the game not only entertains but also fosters a sense of community among players who share a passion for the art of flying kites. As virtual kites dance in the sky, *Kite Flying - Pipa Combate* continues to soar as a captivating and worldwide phenomenon.
+
+# Play
+
+https://mngz47.github.io/games/kite/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
