@@ -1,0 +1,11 @@
+# Prize Wheel
+
+Spin to Win: Lucky Prize Wheel is an engaging and rewarding mobile game that adds an element of excitement to the thrill of chance. This game revolves around the concept of a virtual prize wheel, offering players the opportunity to spin and win a variety of exciting rewards.
+
+# Play
+
+https://mngz47.github.io/games/prize/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
