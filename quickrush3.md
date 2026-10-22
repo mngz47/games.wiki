@@ -1,4 +1,4 @@
-# Quick Rush
+# Quick Rush 
 
 Quick Rush3: Endless Sprint is a thrilling and addictive mobile game that keeps players on their toes as they guide a relentless character through a non-stop sprint. With a simple yet engaging premise, players must control the character to avoid obstacles like fire and cliffs while grabbing gold coins to maximize their score.
 
