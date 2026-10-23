@@ -8,6 +8,8 @@ Rhythm Challenges: The core gameplay revolves around rhythm challenges where pla
 
 https://mngz47.github.io/games/rhythm/
 
+https://mngz47.itch.io/rhythm-challenges
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
