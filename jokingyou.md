@@ -47,6 +47,8 @@ Players can share their maze-solving strategies, humorous encounters, and achiev
 
 https://mngz47.github.io/games/jokingyou/
 
+https://mngz47.itch.io/joking-you-platformer
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
