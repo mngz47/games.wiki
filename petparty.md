@@ -9,6 +9,8 @@ Tile-Matching Mechanics: The core gameplay revolves around classic tile-matching
 
 https://mngz47.github.io/games/petparty/
 
+https://mngz47.itch.io/pet-party-tile-match
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
