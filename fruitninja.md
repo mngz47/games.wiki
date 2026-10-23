@@ -48,6 +48,8 @@ Due to its intuitive controls and engaging mechanics, *Fruit Ninja* found its wa
 
 https://mngz47.github.io/games/fruit/
 
+https://mngz47.itch.io/fruit-ninja
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
