@@ -8,6 +8,8 @@ Susliks is a delightful and inclusive mobile game that transcends age barriers, 
 
 https://mngz47.github.io/games/susliks/
 
+https://mngz47.itch.io/susli
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
