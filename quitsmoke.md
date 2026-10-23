@@ -9,6 +9,8 @@ Rebound Racket Fury is an electrifying and innovative arcade game that merges th
 
 https://mngz47.github.io/games/quitsmoke/
 
+https://mngz47.itch.io/quit-smoke
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
