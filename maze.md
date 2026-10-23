@@ -1,6 +1,6 @@
-#Maze 
+# Ninja Legend Maze 
 
-<img width="1105" height="630" alt="maze" src="https://github.com/user-attachments/assets/f962d771-d079-498b-a504-f5f329cb2b79" />
+<img width="1102" height="653" alt="ninja_legend_maize" src="https://github.com/user-attachments/assets/42249f8e-3417-48d3-99f7-48c47df932e1" />
 
 
 avoid the guards and navigate the maze collecting points, to make it to the next stage
