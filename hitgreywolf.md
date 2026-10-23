@@ -1,4 +1,4 @@
-# Grey Wolf
+# Hit Gray Wolf 3
 
 <img width="449" height="379" alt="cover_image" src="https://github.com/user-attachments/assets/d5d915cd-cf90-4837-a329-ec3ff354b9ca" />
 
