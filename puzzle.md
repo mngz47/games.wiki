@@ -9,6 +9,8 @@ SlideLogic: Timed Tile Challenge is a captivating digital puzzle game that combi
 
 https://mngz47.github.io/games/puzzle/
 
+https://mngz47.itch.io/monsters-and-minions-puzzle
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
