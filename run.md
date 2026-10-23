@@ -9,6 +9,8 @@ Speed Sprinter: Endless Escape is an exhilarating endless runner game that puts 
 
 https://mngz47.github.io/games/run/
 
+https://mngz47.itch.io/running-obstacle
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
