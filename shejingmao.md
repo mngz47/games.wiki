@@ -10,6 +10,8 @@ Shenjingmao Puzzle Quest is a captivating and intellectually stimulating game th
 
 https://mngz47.github.io/games/shenjingmao/
 
+https://mngz47.itch.io/shenjingmao-puzzle-quest
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
