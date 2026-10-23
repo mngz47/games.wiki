@@ -9,6 +9,8 @@ Tacit is a fast-paced and visually engaging puzzle game that challenges players 
 
 https://mngz47.github.io/games/tacit/
 
+https://mngz47.itch.io/tacit
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
