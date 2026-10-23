@@ -51,6 +51,8 @@ The game promotes community interaction through score-sharing, leaderboards, and
 
 https://mngz47.github.io/games/kupao/
 
+https://mngz47.itch.io/kupao-platformer
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/platformer.html
