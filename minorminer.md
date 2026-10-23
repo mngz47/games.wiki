@@ -9,6 +9,8 @@ Minor Miner is a 2D hardcore platformer game that follows the adventures of a je
 
 https://mngz47.github.io/games/minorminer/
 
+https://mngz47.itch.io/minor-miner
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/platformer.html 
