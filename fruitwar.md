@@ -47,6 +47,8 @@ The game encourages community interaction through leaderboards, achievements, an
 
 https://mngz47.github.io/games/fruitwar/
 
+https://mngz47.itch.io/fruit-war
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
