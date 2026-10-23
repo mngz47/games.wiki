@@ -48,6 +48,8 @@ The game is not only known for its immersive gameplay but also for its humor and
 
 https://mngz47.github.io/games/magicplain/
 
+https://mngz47.itch.io/magic-plain
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
