@@ -1,4 +1,4 @@
-# Plane
+# Mercury Plane War
 
 <img width="349" height="421" alt="plane" src="https://github.com/user-attachments/assets/8bb455f1-cf04-4fef-9f81-88504df4ae58" />
 
@@ -8,6 +8,8 @@ Plane is an exhilarating arcade plane game that takes players on a thrilling jou
 # Play
 
 https://mngz47.github.io/games/plane/
+
+https://mngz47.itch.io/mercury-plane-war
 
 # Categories
 
