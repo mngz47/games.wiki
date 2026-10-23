@@ -50,6 +50,8 @@ The game is designed for accessibility, offering user-friendly controls that cat
 
 https://mngz47.github.io/games/kite/
 
+https://mngz47.itch.io/kite
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
