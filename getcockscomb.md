@@ -51,6 +51,8 @@ Players can share their high scores, strategies, and reflex achievements within 
 
 https://mngz47.github.io/games/getcockscomb/
 
+https://mngz47.itch.io/get-cocks-comb
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
