@@ -40,3 +40,11 @@
 **Conclusion:**
 
 *Colorful Squares* has successfully carved a niche in the world of puzzle games by offering a delightful mix of simplicity, strategy, and mental stimulation. With its colorful aesthetics, straightforward gameplay, and features like charts and achievements, the game caters to a diverse audience of puzzle enthusiasts. As players immerse themselves in the addictive world of matching same-colored squares, *Colorful Squares* stands as a testament to the enduring appeal of well-crafted and thought-provoking puzzle experiences.
+
+# Play
+
+https://mngz47.github.io/games/eliminate/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
