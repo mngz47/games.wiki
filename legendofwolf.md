@@ -44,6 +44,8 @@ Revelations emerge as the trial reaches its climax. The Wolf's identity is expos
 
 https://mngz47.github.io/games/legendofwolf/
 
+https://mngz47.itch.io/legend-of-wolf
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
