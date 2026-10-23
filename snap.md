@@ -10,6 +10,8 @@ Velocity Pursuit: Aerial Speed Trap is an adrenaline-fueled racing game that tak
 
 https://mngz47.github.io/games/snap/
 
+https://mngz47.itch.io/aerial-speed-trap
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
