@@ -11,4 +11,10 @@ The game features multiple levels, each with different glass surfaces, such as l
 
 **Wipe Glass** combines calming, repetitive gameplay with realistic physics, providing players with a virtual window-cleaning experience. Its engaging and easy-to-understand mechanics, coupled with soothing visuals and sounds, have made it a popular choice among casual mobile gamers.
 
+# Play
+
 https://mngz47.github.io/games/wipeglass/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
