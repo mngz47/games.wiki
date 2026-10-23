@@ -9,6 +9,8 @@ When the fox shows its head hit it, react fast.
 
 https://mngz47.github.io/games/hitgraywolf3/
 
+https://mngz47.itch.io/hit-gray-wolf-3
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
