@@ -51,6 +51,8 @@ Players can share their high scores, strategies, and achievements within the gam
 
 https://mngz47.github.io/games/hitball/
 
+https://mngz47.itch.io/hit-ball
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
