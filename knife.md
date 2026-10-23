@@ -50,6 +50,8 @@ The *Knife Challenge* stands as a thrilling testament to the fusion of precision
 
 https://mngz47.github.io/games/knifehit3/ 
 
+https://mngz47.itch.io/knife-hit-3
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
