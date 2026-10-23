@@ -9,6 +9,8 @@ Quick Rush3: Endless Sprint is a thrilling and addictive mobile game that keeps 
 
 https://mngz47.github.io/games/quickrush3/
 
+https://mngz47.itch.io/quick-rush-3
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
