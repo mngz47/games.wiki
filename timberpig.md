@@ -8,6 +8,8 @@ Timber Tactician: Branch Bash is a thrilling and challenging mobile game that co
 
 https://mngz47.github.io/games/timberpig/
 
+https://mngz47.itch.io/timber-pig
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
