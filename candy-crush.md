@@ -15,4 +15,13 @@ Candy Crush Saga is known for its colorful, vibrant graphics, engaging sound eff
 
 The game's widespread appeal, simple mechanics, and ability to offer casual, bite-sized gaming experiences have made Candy Crush Saga one of the most iconic mobile games in the world. It has earned numerous accolades and remains a defining title in the mobile puzzle genre.
 
+
+# Play
+
 https://mngz47.github.io/candy-crush/
+
+https://mngz47.itch.io/candy-crush
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
