@@ -41,3 +41,14 @@ The multiplayer aspect of *Eat Ball* fosters a vibrant community of players who 
 **Conclusion:**
 
 *Eat Ball* offers an exhilarating journey into the microscopic world of cellular competition, where survival depends on strategic decisions and the relentless pursuit of growth. With its engaging multiplayer dynamics, the game invites players to immerse themselves in a dynamic and ever-evolving environment, where only the most skilled and strategic cells can ascend to become the largest and most formidable entities in the game.
+
+# Play
+
+https://mngz47.github.io/games/eatball/
+
+https://mngz47.itch.io/eat-ball
+
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
