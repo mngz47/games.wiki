@@ -8,6 +8,8 @@ Educational counting game: select numbers in the right order to score points.
 
 https://mngz47.github.io/HTML5-Games/count-99/
 
+https://mngz47.itch.io/count-99
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
