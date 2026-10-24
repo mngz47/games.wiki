@@ -18,6 +18,8 @@ Though originally designed as a quirky and functional Easter egg, the Dinosaur G
 
 https://mngz47.github.io/chrome-trex-game/
 
+https://mngz47.itch.io/chrome-t-rex
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
