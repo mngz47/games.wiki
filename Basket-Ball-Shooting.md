@@ -6,7 +6,7 @@ Score the ball into the basket using different throwing speeds - move through th
 
 # Play
 
-https://mngz47.github.io/HTML5-Games/ball-shooting\
+https://mngz47.github.io/HTML5-Games/ball-shooting
 
 https://mngz47.itch.io/basket-ball-shooting
 
