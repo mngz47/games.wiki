@@ -8,6 +8,8 @@ Untie the knot to complete the game.
 
 https://mngz47.github.io/HTML5-Games/canvas-untangle-game/
 
+https://mngz47.itch.io/untangle-puzzle-game
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
