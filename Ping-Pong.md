@@ -10,6 +10,8 @@ Two player ping pong. Use the controls (w,s up,down) to hit the ball and prevent
 
 https://mngz47.github.io/HTML5-Games/pingpoing/
 
+https://mngz47.itch.io/ping-pong
+
 # Categories
 
 https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
