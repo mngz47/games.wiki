@@ -12,4 +12,14 @@ Space Invaders was revolutionary for its time, introducing concepts like score t
 
 The game was a huge commercial success and was widely influential, inspiring many sequels, ports, and similar games. Its cultural impact remains strong, as it not only helped define the arcade game industry but also played a key role in establishing video games as a mainstream entertainment medium. The iconic pixelated graphics and the repetitive yet addictive gameplay made Space Invaders a global phenomenon, cementing its place in gaming history as one of the most important and recognizable video games of all time.
 
+
+
+# Play
+
 https://mngz47.github.io/space-invaders/
+
+https://mngz47.itch.io/space-vaders
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
