@@ -13,4 +13,11 @@ In addition to the default version of the game, it has received updates over the
 
 Though originally designed as a quirky and functional Easter egg, the Dinosaur Game has since become a widely recognized part of Google Chrome's culture and is beloved by many for its nostalgic, minimalist design and engaging, casual gameplay.
 
-https://mngz47.github.io/games/chrome-trex-game/
+
+# Play
+
+https://mngz47.github.io/chrome-trex-game/
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
