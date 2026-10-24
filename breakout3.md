@@ -1,3 +1,7 @@
+# Breakout 3
+
+<img width="804" height="602" alt="cover_image" src="https://github.com/user-attachments/assets/14dfc71b-2ce5-4019-a99a-4456c6580bd2" />
+
 **Breakout: A Pioneering Arcade Classic**
 
 **Introduction:**
@@ -31,3 +35,13 @@ Beyond its technological contributions, *Breakout* became ingrained in popular c
 **Conclusion:**
 
 *Breakout* remains a testament to the creativity and innovation that defined the early years of video gaming. Steve Wozniak's design, inspired by the visions of Nolan Bushnell and Steve Bristow, gave birth to an enduring classic that not only entertained but also played a pivotal role in shaping the trajectory of the gaming industry. As an iconic arcade game, *Breakout* continues to be celebrated for its historical significance, cultural impact, and the timeless joy it brought to countless players around the world.
+
+# Play
+
+https://mngz47.github.io/games/breakout3/
+
+https://mngz47.itch.io/breakout3
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
