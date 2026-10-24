@@ -1,3 +1,4 @@
+# Monster Wants Candy
 
 ![image](https://github.com/mngz47/games/assets/15697629/1e61bdff-899c-4f93-b0b0-a7c25d9676ab)
 
@@ -41,3 +42,14 @@ As players progress through the levels, they unlock new challenges, discover hid
 **Conclusion:**
 
 *Sweet Little Monster* combines a captivating narrative with engaging gameplay, delivering a memorable candy-filled adventure. The game's charming characters, visually appealing design, and universal themes contribute to its widespread appeal. Whether players are seeking a heartwarming storyline or a fun and strategic gaming experience, Sweet Little Monster offers a delightful journey through a world where love and candy triumph over adversity.
+
+
+# Play
+
+https://mngz47.github.io/games/candy/
+
+https://mngz47.itch.io/monster-wants-candy
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html
