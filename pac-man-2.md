@@ -17,4 +17,12 @@ The success of Pac-Man was not limited to arcade machines; it also led to a wide
 Pac-Man's innovative design helped expand the scope of what video games could achieve, breaking away from the trend of violent or space-themed games that dominated the arcade market at the time. The game introduced a new genre—action maze chase games—that would influence many future titles. With its colorful graphics, catchy sound effects, and memorable characters, Pac-Man has remained a significant part of video game history, often cited as one of the greatest video games of all time.
 
 
+# Play
+
 https://mngz47.github.io/pac-man-2/
+
+https://mngz47.itch.io/pac-man-2
+
+# Categories
+
+https://mngz47.github.io/mongeziSibongakonke/docs/arcade.html 
